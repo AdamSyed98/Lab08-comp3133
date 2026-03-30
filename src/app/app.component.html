@@ -1,0 +1,15 @@
+<h1>{{ title }}</h1>
+
+<h2>Exercise 2 - Custom Pipe Demo</h2>
+<p>Hero names below use the <strong>removeSpaces</strong> pipe to remove dashes.</p>
+
+<ul>
+  <li *ngFor="let hero of heroes">
+    {{ hero.id }} - {{ hero.name | removeSpaces }}
+  </li>
+</ul>
+
+<h2>Exercise 3 - Custom Directive Demo</h2>
+<p>Type in the textbox and click away. The text will become uppercase.</p>
+
+<input type="text" appInputFormat placeholder="Type something here" />
